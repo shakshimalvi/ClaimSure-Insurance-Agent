@@ -1,4 +1,5 @@
 import os
+from pathlib import Path
 from urllib import response
 from dotenv import load_dotenv
 from openai import OpenAI
