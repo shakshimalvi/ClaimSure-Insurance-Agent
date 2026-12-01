@@ -1,0 +1,11 @@
+pandas
+numpy
+python-dotenv
+pydantic
+langchain
+langchain-openai
+langgraph
+langsmith
+streamlit
+matplotlib
+openai
