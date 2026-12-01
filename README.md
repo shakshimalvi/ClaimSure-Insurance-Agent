@@ -217,6 +217,10 @@ The project uses two CSV datasets:
 
 ## 📈 Project Results
 
+<img width="1678" height="586" alt="Screenshot 2026-12-01 193232" src="https://github.com/user-attachments/assets/860d0f68-0dcf-437e-9729-cdc744b14f95" />
+<img width="1885" height="775" alt="Screenshot 2026-12-01 193216" src="https://github.com/user-attachments/assets/618fcb98-1b76-4804-b5c4-50faa367d289" />
+<img width="1869" height="359" alt="Screenshot 2026-12-01 193158" src="https://github.com/user-attachments/assets/f8c07892-8ce5-4e96-be52-8656aebb776e" />
+<img width="1897" height="747" alt="Screenshot 2026-12-01 193151" src="https://github.com/user-attachments/assets/217f3834-5374-48b5-9d0d-d3fe4ba3a12c" />
 
 
 The original rule-based batch processing run evaluated 40 claims.
