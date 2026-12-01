@@ -4,10 +4,18 @@ from dotenv import load_dotenv
 from openai import OpenAI
 
 # Load environment variables
-load_dotenv()
 
-# Get NVIDIA API key
+BASE_DIR = Path(__file__).resolve().parent.parent
+load_dotenv(BASE_DIR / ".env")
+
 api_key = os.getenv("NVIDIA_API_KEY")
+
+if not api_key:
+    try:
+        import streamlit as st
+        api_key = st.secrets.get("NVIDIA_API_KEY")
+    except Exception:
+        api_key = None
 
 if not api_key:
     raise ValueError("NVIDIA API key not found!")
